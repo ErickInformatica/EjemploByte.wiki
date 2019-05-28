@@ -76,3 +76,20 @@ export class AlmacenadoraComponent implements OnInit {
 
 }
 ```
+### component.html
+```html
+<table class="table">
+  <thead>
+      <tr>
+          <th>codigo</th>
+          <th>descripcion</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr *ngFor="let alm of almacenadoras">
+          <td>{{ alm.codigo }}</td>   
+          <td>{{ alm.descripcion }}</td>     
+      </tr>
+  </tbody>
+</table>
+```
