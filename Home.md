@@ -42,6 +42,7 @@ export class AlmacenadorasService {
 
 # Componente Almacendora
 ### component.ts
+```typescript
 import { Component, OnInit } from '@angular/core';
 import { AlmacenadorasService } from '../../services/almacenadoras.service';
 import { Almacenadoras } from '../../models/almacenadoras.model';
@@ -74,3 +75,4 @@ export class AlmacenadoraComponent implements OnInit {
   }
 
 }
+```
