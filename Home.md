@@ -1,4 +1,3 @@
-Welcome to the EjemploByte wiki!
 
 # Modelo Almacenadora
 ```typescript
