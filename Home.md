@@ -39,3 +39,38 @@ export class AlmacenadorasService {
 }
 
 ```
+
+# Componente Almacendora
+### component.ts
+import { Component, OnInit } from '@angular/core';
+import { AlmacenadorasService } from '../../services/almacenadoras.service';
+import { Almacenadoras } from '../../models/almacenadoras.model';
+
+
+
+@Component({
+  selector: 'app-home',
+  templateUrl: './almacenadora.component.html',
+  styleUrls: ['./almacenadora.component.scss'],
+  providers: [AlmacenadorasService]
+})
+export class AlmacenadoraComponent implements OnInit {
+  public almacenadoras: Almacenadoras;
+  public status;
+
+  constructor(public _almacenadorasService: AlmacenadorasService) { }
+
+  ngOnInit() {
+    this.listarAlmacenadoras()
+  }
+
+ listarAlmacenadoras(){
+    this._almacenadorasService.listAlmacenadoras().subscribe(
+      response=>{
+        console.log(response)
+        this.almacenadoras = response;
+      }
+    )
+  }
+
+}
