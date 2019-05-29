@@ -68,7 +68,9 @@ export class AlmacenadoraComponent implements OnInit {
   public almacenadoras: Almacenadoras;
   public visualizarAlmacenadora: Almacenadoras;
 
-  constructor(public _almacenadorasService: AlmacenadorasService) { }
+  constructor(public _almacenadorasService: AlmacenadorasService) { 
+      this.visualizarAlmacenadora = new Almacenadoras(0,0,"","","",true)
+  }
 
   ngOnInit() {
     this.listarAlmacenadoras()
